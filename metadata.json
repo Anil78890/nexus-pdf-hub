@@ -1,0 +1,7 @@
+{
+  "name": "Nexus PDF Hub",
+  "description": "A futuristic, highly responsive multi-tool hub featuring PDF, image, and utility tools with a neon glow UI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
